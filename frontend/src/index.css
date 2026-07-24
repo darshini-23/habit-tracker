@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #152219;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(143,190,122,0.06), transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(79,168,160,0.07), transparent 45%);
+}
+
+/* Perforated ticket-stub edge, used for notification cards */
+.ticket-edge {
+  position: relative;
+}
+.ticket-edge::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  right: 12px;
+  height: 12px;
+  background-image: radial-gradient(circle, #152219 5px, transparent 5.5px);
+  background-size: 16px 12px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+::selection {
+  background: #4FA8A0;
+  color: #152219;
+}
